@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic-settings
+chromadb
+pymupdf
+python-dotenv
+python-jose[cryptography]
+email-validator
+motor
+bcrypt
+httpx
+pytest
+pytest-asyncio
+reportlab
+slowapi

@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env
+
+# SQLite and local databases
+*.sqlite3
+chroma_db/
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+
+# IDE/editor files
+.vscode/
+*.swp
